@@ -1,0 +1,70 @@
+import { Link } from "wouter";
+
+export function Footer() {
+  return (
+    <footer className="border-t border-border bg-foreground text-background">
+      <div className="mx-auto max-w-6xl px-6 py-16">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="sm:col-span-2 lg:col-span-1">
+            <span className="text-lg font-semibold tracking-tight">
+              DEXALOR<span className="text-primary"> LTD</span>
+            </span>
+            <p className="mt-4 text-sm leading-relaxed opacity-60" data-testid="text-footer-description">
+              Digital infrastructure and software engineering for the modern economy.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Navigation</h4>
+            <ul className="mt-4 space-y-3">
+              <li>
+                <Link href="/">
+                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-home">Home</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/services">
+                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-services">Services</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/legal">
+                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-legal">Legal & Compliance</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact">
+                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-contact">Contact</span>
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Services</h4>
+            <ul className="mt-4 space-y-3">
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-1">Software Development</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-2">E-commerce Systems</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-3">Data & Hosting</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-4">IT Consultancy</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Company</h4>
+            <ul className="mt-4 space-y-3">
+              <li><span className="text-sm opacity-60" data-testid="text-footer-company-number">Company No. NI731991</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-address">Belfast, Northern Ireland</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-16 border-t border-background/10 pt-8">
+          <p className="text-center text-xs opacity-40" data-testid="text-footer-copyright">
+            &copy; {new Date().getFullYear()} DEXALOR LTD. All rights reserved. Registered in Northern Ireland.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
