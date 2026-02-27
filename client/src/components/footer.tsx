@@ -56,7 +56,12 @@ export function Footer() {
               <li><span className="text-sm font-medium opacity-80" data-testid="text-footer-company-name">DEXALOR LTD</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-company-number">Company No. NI731991</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-address">Office 1276, 92 Castle Street, Belfast, Northern Ireland, BT1 1HE</span></li>
-
+              <li>
+                <a href="https://www.privacypolicies.com/live/3392fa7b-fa5b-4e0e-a8cc-f03f82028c72" target="_blank" rel="noopener noreferrer" className="text-sm opacity-60 transition-opacity" data-testid="link-footer-privacy">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="https://www.termsfeed.com/live/ab5a1e6c-ab4c-4078-8156-5d2930f106d9" target="_blank" rel="noopener noreferrer" className="text-sm opacity-60 transition-opacity" data-testid="link-footer-terms">Terms & Conditions</a>
+              </li>
             </ul>
           </div>
         </div>
