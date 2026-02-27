@@ -71,15 +71,9 @@ export default function Home() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary" data-testid="text-about-label">About Us</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-about-heading">Technology & Growth Agency</h2>
-            <div className="mt-6 space-y-4" data-testid="text-about-description">
-              <p className="text-base leading-relaxed text-muted-foreground">We operate at the intersection of engineering and commerce, focusing on three core pillars:</p>
-              <ul className="space-y-3 text-base leading-relaxed text-muted-foreground">
-                <li><span className="font-medium text-foreground">SaaS Ecosystems:</span> Building and scaling complex cloud-based software solutions.</li>
-                <li><span className="font-medium text-foreground">Mobile Applications:</span> Developing high-performance apps for global iOS and Android markets.</li>
-                <li><span className="font-medium text-foreground">Retail Brands:</span> Operating our own portfolio of direct-to-consumer e-commerce stores.</li>
-              </ul>
-              <p className="text-base leading-relaxed text-muted-foreground">We don't just develop technology — we own and scale the businesses behind it.</p>
-            </div>
+            <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">
+              DEXALOR LTD - Technology & Growth Agency operating at the intersection of engineering and commerce by focusing on three core pillars: building and scaling complex cloud-based SaaS ecosystems, developing high-performance mobile applications for global iOS and Android markets, and operating our own portfolio of direct-to-consumer e-commerce retail brands. We don't just develop technology — we own and scale the businesses behind it.
+            </p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             <Card data-testid="card-focus-1">
