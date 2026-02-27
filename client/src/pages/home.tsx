@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEO } from "@/components/seo";
-import { ArrowRight, Cloud, Smartphone, ShoppingCart, Database } from "lucide-react";
+import { ArrowRight, Cloud, Smartphone, ShoppingCart, Database, Globe, Lightbulb } from "lucide-react";
 
 const expertise = [
   {
@@ -76,28 +76,32 @@ export default function Home() {
             <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">DEXALOR LTD is a multi-disciplinary technology and growth agency. We bridge the gap between complex software engineering and strategic market expansion. Our core expertise lies in developing proprietary SaaS ecosystems and high-performance mobile applications, combined with data-driven growth strategies to ensure long-term digital success.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
-            <Card data-testid="card-stat-1">
+            <Card data-testid="card-focus-1">
               <CardContent className="p-6">
-                <p className="text-3xl font-bold text-primary">NI</p>
-                <p className="mt-2 text-sm text-muted-foreground">Registered in Northern Ireland</p>
+                <Globe className="h-6 w-6 text-primary" />
+                <p className="mt-3 text-sm font-semibold">Web Platforms</p>
+                <p className="mt-1 text-xs text-muted-foreground">Scalable web apps and SaaS products</p>
               </CardContent>
             </Card>
-            <Card data-testid="card-stat-2">
+            <Card data-testid="card-focus-2">
               <CardContent className="p-6">
-                <p className="text-3xl font-bold text-foreground">4</p>
-                <p className="mt-2 text-sm text-muted-foreground">Core expertise areas</p>
+                <Smartphone className="h-6 w-6 text-primary" />
+                <p className="mt-3 text-sm font-semibold">Mobile Apps</p>
+                <p className="mt-1 text-xs text-muted-foreground">iOS and Android development</p>
               </CardContent>
             </Card>
-            <Card data-testid="card-stat-3">
+            <Card data-testid="card-focus-3">
               <CardContent className="p-6">
-                <p className="text-3xl font-bold text-foreground">BT1</p>
-                <p className="mt-2 text-sm text-muted-foreground">Belfast city centre</p>
+                <ShoppingCart className="h-6 w-6 text-primary" />
+                <p className="mt-3 text-sm font-semibold">E-commerce</p>
+                <p className="mt-1 text-xs text-muted-foreground">Digital retail and online commerce</p>
               </CardContent>
             </Card>
-            <Card data-testid="card-stat-4">
+            <Card data-testid="card-focus-4">
               <CardContent className="p-6">
-                <p className="text-3xl font-bold text-foreground">UK</p>
-                <p className="mt-2 text-sm text-muted-foreground">UK/NI regulatory compliance</p>
+                <Lightbulb className="h-6 w-6 text-primary" />
+                <p className="mt-3 text-sm font-semibold">Consulting</p>
+                <p className="mt-1 text-xs text-muted-foreground">Strategy and digital transformation</p>
               </CardContent>
             </Card>
           </div>
