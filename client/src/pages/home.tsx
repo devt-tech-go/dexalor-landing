@@ -50,7 +50,7 @@ export default function Home() {
           <p
             className="mx-auto mt-8 max-w-2xl text-base leading-relaxed opacity-60 sm:text-lg"
             data-testid="text-hero-subheadline"
-          >We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy</p>
+          >We design, build, and operate high-performance SaaS platforms, mobile applications, and proprietary e-commerce brands</p>
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <Link href="/services">
               <Button size="lg" data-testid="button-hero-capabilities">
