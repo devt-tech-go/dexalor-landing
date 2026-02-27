@@ -10,7 +10,7 @@ export function Footer() {
               DEXALOR<span className="text-primary"> LTD</span>
             </span>
             <p className="mt-4 text-sm leading-relaxed opacity-60" data-testid="text-footer-description">
-              A product-focused technology firm designing, building, and operating digital products for the global economy.
+              Technology & Growth Agency
             </p>
           </div>
 
