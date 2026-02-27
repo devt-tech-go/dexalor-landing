@@ -43,10 +43,10 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Expertise</h4>
             <ul className="mt-4 space-y-3">
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-1">SaaS & Cloud Infrastructure</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-2">Mobile Engineering</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-3">Digital Commerce Systems</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-4">Data Operations</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-1">SaaS & Cloud Infrastructure</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-2">Mobile Engineering</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-3">Digital Commerce Systems</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-4">Data Operations</span></li>
             </ul>
           </div>
 

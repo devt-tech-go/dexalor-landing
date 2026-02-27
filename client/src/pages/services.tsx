@@ -2,27 +2,40 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEO } from "@/components/seo";
-import { Code, ShoppingCart, Database, Lightbulb, ArrowRight, CheckCircle } from "lucide-react";
+import { Cloud, Smartphone, ShoppingCart, Database, ArrowRight, CheckCircle } from "lucide-react";
 
 const services = [
   {
-    icon: Code,
-    title: "Software Development",
-    subtitle: "Custom Web Applications & Domestic Software Solutions",
-    description: "We design and build bespoke software systems that solve real business problems. From internal tools and workflow automation to customer-facing platforms, our development practice delivers robust, maintainable codebases built on modern technology stacks.",
+    icon: Cloud,
+    title: "SaaS & Cloud Infrastructure",
+    subtitle: "Scalable Environments & Robust Backend Systems",
+    description: "Architecting scalable software-as-a-service environments and robust backend systems designed for global growth. From multi-tenant architectures to high-availability cloud deployments, we build the foundation for modern digital products.",
     capabilities: [
-      "Full-stack web application development",
+      "Multi-tenant SaaS platform architecture",
+      "Cloud infrastructure provisioning and management",
       "API design and microservices architecture",
-      "Legacy system modernisation",
-      "Mobile-responsive progressive web apps",
-      "Automated testing and CI/CD pipelines",
+      "Automated scaling and load balancing",
+      "CI/CD pipelines and DevOps automation",
+    ],
+  },
+  {
+    icon: Smartphone,
+    title: "Mobile Engineering",
+    subtitle: "High-Performance iOS & Android Applications",
+    description: "Development of high-performance iOS and Android applications with a focus on seamless user experience and performance. We deliver native and cross-platform solutions that meet the highest standards of quality and reliability.",
+    capabilities: [
+      "Native iOS and Android development",
+      "Cross-platform mobile solutions",
+      "UI/UX design and prototyping",
+      "App Store optimisation and deployment",
+      "Performance monitoring and analytics",
     ],
   },
   {
     icon: ShoppingCart,
-    title: "E-commerce Systems",
-    subtitle: "End-to-End Retail Tech & Platform Integration",
-    description: "We build and integrate complete e-commerce ecosystems that scale with your business. From payment processing and inventory management to customer analytics and omnichannel strategies, we provide the technical foundation for digital retail.",
+    title: "Digital Commerce Systems",
+    subtitle: "Proprietary Technologies & Integrated Retail Infrastructure",
+    description: "Building proprietary technologies and integrated retail infrastructures for modern online commerce. We design and implement end-to-end commerce ecosystems that scale with your business and maximise conversion.",
     capabilities: [
       "Custom e-commerce platform development",
       "Payment gateway integration",
@@ -33,28 +46,15 @@ const services = [
   },
   {
     icon: Database,
-    title: "Data & Hosting",
-    subtitle: "Secure Data Processing & Scalable Cloud Hosting",
-    description: "We deliver secure, high-performance hosting and data infrastructure designed for reliability and compliance. Our solutions ensure your data is processed, stored, and served with enterprise-grade security and uptime guarantees.",
+    title: "Data Operations",
+    subtitle: "Managed Data Processing & Secure Hosting",
+    description: "Managed data processing and secure hosting solutions, ensuring high availability and compliance for digital assets. Our infrastructure is built for reliability, security, and regulatory adherence across jurisdictions.",
     capabilities: [
-      "Cloud infrastructure provisioning and management",
       "Data pipeline design and ETL processes",
       "Database architecture and optimisation",
       "SSL/TLS and security hardening",
       "Monitoring, alerting, and disaster recovery",
-    ],
-  },
-  {
-    icon: Lightbulb,
-    title: "IT Consultancy",
-    subtitle: "Strategic Digital Transformation & Tech Audit",
-    description: "We provide strategic guidance to organisations navigating digital transformation. Our consultancy services help you make informed technology decisions, optimise existing systems, and build roadmaps for sustainable growth.",
-    capabilities: [
-      "Technology stack evaluation and recommendation",
-      "Digital transformation strategy",
-      "Security and compliance auditing",
-      "Infrastructure cost optimisation",
-      "Technical due diligence and review",
+      "GDPR and regulatory compliance",
     ],
   },
 ];
