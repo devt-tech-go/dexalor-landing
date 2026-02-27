@@ -78,9 +78,6 @@ export default function Home() {
               Engineering solutions from Belfast.
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">DEXALOR LTD — Software Development & Digital Commerce Solutions. From custom web services and SaaS infrastructure to strategic IT consulting and global online retail, we provide the technology that powers modern business. Digital-first, scalable, and engineered for performance.</p>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description-2">
-              From custom software development to comprehensive e-commerce ecosystems, our team combines technical expertise with strategic insight to transform how organisations operate and grow.
-            </p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             <Card data-testid="card-stat-1">
