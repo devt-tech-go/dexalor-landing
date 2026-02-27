@@ -59,7 +59,7 @@ export default function Legal() {
                   <p className="text-base font-medium">Office 1276</p>
                   <p className="text-base font-medium">92 Castle Street</p>
                   <p className="text-base font-medium">Belfast, Northern Ireland</p>
-                  <p className="text-base font-medium">BT1 1HE</p>
+                  <p className="text-base font-medium">United Kingdom, BT1 1HE</p>
                 </address>
               </div>
             </CardContent>

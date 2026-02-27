@@ -172,7 +172,8 @@ export default function Contact() {
               <h3 className="mt-4 text-sm font-semibold">Registered Office</h3>
               <address className="mt-1 text-sm leading-relaxed text-muted-foreground not-italic" data-testid="text-contact-address">
                 Office 1276, 92 Castle Street<br />
-                Belfast, Northern Ireland, BT1 1HE
+                Belfast, Northern Ireland<br />
+                United Kingdom, BT1 1HE
               </address>
             </div>
 
