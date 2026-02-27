@@ -35,9 +35,9 @@ export default function Home() {
         description="DEXALOR LTD is a product-focused technology firm based in Belfast. We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy."
       />
       <section className="relative flex min-h-[85vh] items-center justify-center bg-foreground text-background">
-        <div className="absolute inset-0 opacity-[0.03]" style={{
-          backgroundImage: `radial-gradient(circle at 1px 1px, currentColor 1px, transparent 0)`,
-          backgroundSize: '40px 40px',
+        <div className="absolute inset-0 opacity-[0.04]" style={{
+          backgroundImage: `linear-gradient(currentColor 1px, transparent 1px), linear-gradient(90deg, currentColor 1px, transparent 1px)`,
+          backgroundSize: '60px 60px',
         }} />
         <div className="relative mx-auto max-w-6xl px-6 py-32 text-center">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] opacity-50" data-testid="text-hero-label">Technology & Growth Agency</p>
