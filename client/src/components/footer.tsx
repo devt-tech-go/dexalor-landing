@@ -56,7 +56,7 @@ export function Footer() {
               <li><span className="text-sm font-medium opacity-80" data-testid="text-footer-company-name">DEXALOR LTD</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-company-number">Company No. NI731991</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-address">Office 1276, 92 Castle Street, Belfast, Northern Ireland, BT1 1HE</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-status">Registered in Northern Ireland. Operating in full compliance with UK/NI technology and data regulations.</span></li>
+
             </ul>
           </div>
         </div>
