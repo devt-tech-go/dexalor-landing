@@ -9,8 +9,7 @@ export function Footer() {
             <span className="text-lg font-semibold tracking-tight">
               DEXALOR<span className="text-primary"> LTD</span>
             </span>
-            <p className="mt-4 text-sm leading-relaxed opacity-60 font-medium" data-testid="text-footer-description">Technology & Growth Agency. 
-            We don't just develop technology — we own and scale the businesses behind it</p>
+            <p className="mt-4 opacity-60 font-medium text-[14px]" data-testid="text-footer-description">Technology & Growth Agency.<br /><br />We don't just develop technology — we own and scale the businesses behind it</p>
           </div>
 
           <div>
