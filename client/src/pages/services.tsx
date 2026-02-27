@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEO } from "@/components/seo";
-import { Cloud, Smartphone, ShoppingCart, Database, ArrowRight, CheckCircle } from "lucide-react";
+import { Cloud, Smartphone, ShoppingCart, Database, Lightbulb, ArrowRight, CheckCircle } from "lucide-react";
 
 const services = [
   {
@@ -55,6 +55,19 @@ const services = [
       "SSL/TLS and security hardening",
       "Monitoring, alerting, and disaster recovery",
       "GDPR and regulatory compliance",
+    ],
+  },
+  {
+    icon: Lightbulb,
+    title: "IT Consultancy",
+    subtitle: "Strategic Digital Transformation & Tech Audit",
+    description: "We provide strategic guidance to organisations navigating digital transformation. Our consultancy services help you make informed technology decisions, optimise existing systems, and build roadmaps for sustainable growth.",
+    capabilities: [
+      "Technology stack evaluation and recommendation",
+      "Digital transformation strategy",
+      "Security and compliance auditing",
+      "Infrastructure cost optimisation",
+      "Technical due diligence and review",
     ],
   },
 ];
