@@ -47,12 +47,12 @@ export default function Home() {
             className="mx-auto max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
             data-testid="text-hero-headline"
           >
-            Engineering the Future<br />of Digital Products.
+            Engineering the Future<br />of Digital Products
           </h1>
           <p
             className="mx-auto mt-8 max-w-2xl text-base leading-relaxed opacity-60 sm:text-lg"
             data-testid="text-hero-subheadline"
-          >We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy.</p>
+          >We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy</p>
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <Link href="/services">
               <Button size="lg" data-testid="button-hero-capabilities">
