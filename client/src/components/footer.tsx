@@ -47,6 +47,7 @@ export function Footer() {
               <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-2">Mobile Engineering</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-3">Digital Commerce Systems</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-4">Data Operations</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-expertise-5">IT Consultancy</span></li>
             </ul>
           </div>
 
