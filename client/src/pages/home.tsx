@@ -40,9 +40,7 @@ export default function Home() {
           backgroundSize: '40px 40px',
         }} />
         <div className="relative mx-auto max-w-6xl px-6 py-32 text-center">
-          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] opacity-50" data-testid="text-hero-label">
-            Product-Focused Technology Firm
-          </p>
+          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] opacity-50" data-testid="text-hero-label">Technology & Growth Agency</p>
           <h1
             className="mx-auto max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
             data-testid="text-hero-headline"
