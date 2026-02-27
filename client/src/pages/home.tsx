@@ -141,9 +141,7 @@ export default function Home() {
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl" data-testid="text-cta-heading">
             Ready to build your digital future?
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed opacity-80" data-testid="text-cta-description">
-            Get in touch with our team to discuss how DEXALOR LTD can support your technology goals.
-          </p>
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed opacity-80" data-testid="text-cta-description">We are always open to discussing new ventures, strategic partnerships, and innovative opportunities in the tech and commerce space.</p>
           <div className="mt-8">
             <Link href="/contact">
               <Button size="lg" variant="secondary" data-testid="button-cta-contact">
