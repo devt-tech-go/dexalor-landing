@@ -34,7 +34,6 @@ export default function Home() {
         title="DEXALOR LTD - Digital Infrastructure & Software Engineering | Belfast"
         description="DEXALOR LTD provides scalable web services, e-commerce ecosystems, and strategic IT consultancy for the modern digital economy. Based in Belfast, Northern Ireland."
       />
-
       <section className="relative flex min-h-[85vh] items-center justify-center bg-foreground text-background">
         <div className="absolute inset-0 opacity-[0.03]" style={{
           backgroundImage: `radial-gradient(circle at 1px 1px, currentColor 1px, transparent 0)`,
@@ -71,7 +70,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
         <div className="grid items-center gap-16 lg:grid-cols-2">
           <div>
@@ -79,9 +77,7 @@ export default function Home() {
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-about-heading">
               Engineering solutions from Belfast.
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">
-              DEXALOR LTD is a software engineering and digital infrastructure company registered in Northern Ireland, with our office located at 92 Castle Street, Belfast. We deliver scalable technology solutions that power modern businesses across the digital economy.
-            </p>
+            <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">DEXALOR LTD — Software Development & Digital Commerce Solutions. From custom web services and SaaS infrastructure to strategic IT consulting and global online retail, we provide the technology that powers modern business. Digital-first, scalable, and engineered for performance.</p>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description-2">
               From custom software development to comprehensive e-commerce ecosystems, our team combines technical expertise with strategic insight to transform how organisations operate and grow.
             </p>
@@ -114,7 +110,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="border-t border-border bg-card">
         <div className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
           <div className="text-center">
@@ -144,7 +139,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="bg-primary text-primary-foreground">
         <div className="mx-auto max-w-6xl px-6 py-20 text-center">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl" data-testid="text-cta-heading">
