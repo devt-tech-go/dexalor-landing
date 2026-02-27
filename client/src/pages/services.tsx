@@ -35,7 +35,7 @@ const services = [
     icon: ShoppingCart,
     title: "Digital Commerce Systems",
     subtitle: "Proprietary Technologies & Integrated Retail Infrastructure",
-    description: "Building proprietary technologies and integrated retail infrastructures for modern online commerce. We design and implement end-to-end commerce ecosystems that scale with your business and maximise conversion. We also operate our own direct-to-consumer sales channels, selling proprietary goods and curated products.",
+    description: "Building proprietary technologies and integrated retail infrastructures for modern online commerce. We also operate our own direct-to-consumer sales channels, selling proprietary goods and curated products.",
     capabilities: [
       "Custom e-commerce platform development",
       "Payment gateway integration",
