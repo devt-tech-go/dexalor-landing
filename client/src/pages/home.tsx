@@ -72,9 +72,7 @@ export default function Home() {
         <div className="grid items-center gap-16 lg:grid-cols-2">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary" data-testid="text-about-label">About Us</p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-about-heading">
-              A digital venture studio based in Belfast.
-            </h2>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-about-heading">Full-Cycle Product Agency</h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">
               Based in Belfast, DEXALOR LTD operates as a digital venture studio. Our primary focus is the development of in-house digital products and proprietary software solutions. By leveraging deep technical expertise, we create scalable ecosystems that redefine user interaction and digital commerce. We combine engineering excellence with a product-first mindset to build technology that powers modern business.
             </p>
