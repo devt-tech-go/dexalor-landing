@@ -10,7 +10,7 @@ export function Footer() {
               DEXALOR<span className="text-primary"> LTD</span>
             </span>
             <p className="mt-4 text-sm leading-relaxed opacity-60" data-testid="text-footer-description">
-              Digital infrastructure and software engineering for the modern economy.
+              A product-focused technology firm designing, building, and operating digital products for the global economy.
             </p>
           </div>
 
@@ -24,7 +24,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/services">
-                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-services">Services</span>
+                  <span className="text-sm opacity-60 transition-opacity" data-testid="link-footer-services">Capabilities</span>
                 </Link>
               </li>
               <li>
@@ -41,20 +41,22 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Services</h4>
+            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Expertise</h4>
             <ul className="mt-4 space-y-3">
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-1">Software Development</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-2">E-commerce Systems</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-3">Data & Hosting</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-service-4">IT Consultancy</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-1">SaaS & Cloud Infrastructure</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-2">Mobile Engineering</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-3">Digital Commerce Systems</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-service-4">Data Operations</span></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Company</h4>
+            <h4 className="text-sm font-semibold uppercase tracking-wider opacity-80">Corporate</h4>
             <ul className="mt-4 space-y-3">
+              <li><span className="text-sm font-medium opacity-80" data-testid="text-footer-company-name">DEXALOR LTD</span></li>
               <li><span className="text-sm opacity-60" data-testid="text-footer-company-number">Company No. NI731991</span></li>
-              <li><span className="text-sm opacity-60" data-testid="text-footer-address">Belfast, Northern Ireland</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-address">Office 1276, 92 Castle Street, Belfast, Northern Ireland, BT1 1HE</span></li>
+              <li><span className="text-sm opacity-60" data-testid="text-footer-status">Registered in Northern Ireland. Operating in full compliance with UK/NI technology and data regulations.</span></li>
             </ul>
           </div>
         </div>

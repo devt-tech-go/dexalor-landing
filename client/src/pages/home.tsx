@@ -2,28 +2,28 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEO } from "@/components/seo";
-import { ArrowRight, Code, ShoppingCart, Database, Lightbulb } from "lucide-react";
+import { ArrowRight, Cloud, Smartphone, ShoppingCart, Database } from "lucide-react";
 
-const services = [
+const expertise = [
   {
-    icon: Code,
-    title: "Software Development",
-    description: "Custom web applications and domestic software solutions tailored to your business requirements.",
+    icon: Cloud,
+    title: "SaaS & Cloud Infrastructure",
+    description: "Architecting scalable software-as-a-service environments and robust backend systems designed for global growth.",
+  },
+  {
+    icon: Smartphone,
+    title: "Mobile Engineering",
+    description: "Development of high-performance iOS and Android applications with a focus on seamless user experience and performance.",
   },
   {
     icon: ShoppingCart,
-    title: "E-commerce Systems",
-    description: "End-to-end retail tech and platform integration for modern online commerce.",
+    title: "Digital Commerce Systems",
+    description: "Building proprietary technologies and integrated retail infrastructures for modern online commerce.",
   },
   {
     icon: Database,
-    title: "Data & Hosting",
-    description: "Secure data processing and scalable cloud hosting infrastructure.",
-  },
-  {
-    icon: Lightbulb,
-    title: "IT Consultancy",
-    description: "Strategic digital transformation and comprehensive technology audits.",
+    title: "Data Operations",
+    description: "Managed data processing and secure hosting solutions, ensuring high availability and compliance for digital assets.",
   },
 ];
 
@@ -31,8 +31,8 @@ export default function Home() {
   return (
     <div>
       <SEO
-        title="DEXALOR LTD - Digital Infrastructure & Software Engineering | Belfast"
-        description="DEXALOR LTD provides scalable web services, e-commerce ecosystems, and strategic IT consultancy for the modern digital economy. Based in Belfast, Northern Ireland."
+        title="DEXALOR LTD - Engineering the Future of Digital Products | Belfast"
+        description="DEXALOR LTD is a product-focused technology firm based in Belfast. We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy."
       />
       <section className="relative flex min-h-[85vh] items-center justify-center bg-foreground text-background">
         <div className="absolute inset-0 opacity-[0.03]" style={{
@@ -41,30 +41,30 @@ export default function Home() {
         }} />
         <div className="relative mx-auto max-w-6xl px-6 py-32 text-center">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] opacity-50" data-testid="text-hero-label">
-            Digital Infrastructure & Engineering
+            Product-Focused Technology Firm
           </p>
           <h1
             className="mx-auto max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl"
             data-testid="text-hero-headline"
           >
-            Digital Infrastructure &<br />Software Engineering.
+            Engineering the Future<br />of Digital Products.
           </h1>
           <p
             className="mx-auto mt-8 max-w-2xl text-base leading-relaxed opacity-60 sm:text-lg"
             data-testid="text-hero-subheadline"
           >
-            DEXALOR LTD provides scalable web services, e-commerce ecosystems, and strategic IT consultancy for the modern digital economy.
+            DEXALOR LTD is a product-focused technology firm based in Belfast. We design, build, and operate high-performance SaaS platforms and mobile applications for the global digital economy.
           </p>
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <Link href="/services">
-              <Button size="lg" data-testid="button-hero-services">
-                Our Services
+              <Button size="lg" data-testid="button-hero-capabilities">
+                Our Capabilities
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </Link>
-            <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-background/20 text-background" data-testid="button-hero-contact">
-                Contact Us
+            <Link href="/legal">
+              <Button size="lg" variant="outline" className="border-background/20 text-background" data-testid="button-hero-corporate">
+                Corporate Info
               </Button>
             </Link>
           </div>
@@ -75,9 +75,11 @@ export default function Home() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary" data-testid="text-about-label">About Us</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-about-heading">
-              Engineering solutions from Belfast.
+              A digital venture studio based in Belfast.
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">DEXALOR LTD — Software Development & Digital Commerce Solutions. From custom web services and SaaS infrastructure to strategic IT consulting and global online retail, we provide the technology that powers modern business. Digital-first, scalable, and engineered for performance.</p>
+            <p className="mt-6 text-base leading-relaxed text-muted-foreground" data-testid="text-about-description">
+              Based in Belfast, DEXALOR LTD operates as a digital venture studio. Our primary focus is the development of in-house digital products and proprietary software solutions. By leveraging deep technical expertise, we create scalable ecosystems that redefine user interaction and digital commerce. We combine engineering excellence with a product-first mindset to build technology that powers modern business.
+            </p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             <Card data-testid="card-stat-1">
@@ -89,7 +91,7 @@ export default function Home() {
             <Card data-testid="card-stat-2">
               <CardContent className="p-6">
                 <p className="text-3xl font-bold text-foreground">4</p>
-                <p className="mt-2 text-sm text-muted-foreground">Core service areas</p>
+                <p className="mt-2 text-sm text-muted-foreground">Core expertise areas</p>
               </CardContent>
             </Card>
             <Card data-testid="card-stat-3">
@@ -110,26 +112,26 @@ export default function Home() {
       <section className="border-t border-border bg-card">
         <div className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
           <div className="text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary" data-testid="text-services-label">What We Do</p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-services-heading">
-              Our core capabilities.
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary" data-testid="text-expertise-label">What We Do</p>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl" data-testid="text-expertise-heading">
+              Our core expertise.
             </h2>
           </div>
           <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {services.map((service, index) => (
-              <div key={service.title} data-testid={`card-service-preview-${index}`}>
+            {expertise.map((item, index) => (
+              <div key={item.title} data-testid={`card-expertise-preview-${index}`}>
                 <div className="flex h-12 w-12 items-center justify-center rounded-md bg-primary/5 text-primary">
-                  <service.icon className="h-6 w-6" />
+                  <item.icon className="h-6 w-6" />
                 </div>
-                <h3 className="mt-6 text-base font-semibold">{service.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
+                <h3 className="mt-6 text-base font-semibold">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
               </div>
             ))}
           </div>
           <div className="mt-16 text-center">
             <Link href="/services">
-              <Button variant="outline" data-testid="button-view-services">
-                View All Services
+              <Button variant="outline" data-testid="button-view-capabilities">
+                View All Capabilities
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </Link>
